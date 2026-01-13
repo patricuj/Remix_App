@@ -1,3 +1,5 @@
+<link rel="icon" href="/favicon.ico" />
+
 import {
   isRouteErrorResponse,
   Links,
