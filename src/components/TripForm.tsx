@@ -1,36 +1,34 @@
 import { useState } from "react";
+import locations from "../data/locations.json";
 
 export default function TripForm() {
   const [destination, setDestination] = useState("");
-  const [days, setDays] = useState(3);
 
-  function handleSubmit() {
-    console.log({ destination, days });
-    alert(`Reiseplan: ${destination} i ${days} dager!`);
-  }
+  const isKnownLocation = locations.some(
+    (l) => l.label.toLowerCase() === destination.trim().toLowerCase()
+  );
 
   return (
-    <div className="flex flex-col items-center gap-4">
+    <div className="flex flex-col gap-4">
       <input
-        placeholder="Hvor vil du reise?"
+        list="destinations"
         value={destination}
         onChange={(e) => setDestination(e.target.value)}
-        className="p-3 rounded w-full text-lg bg-white/80 text-black placeholder-gray-500 shadow-md"
+        placeholder="By og land (f.eks. Oslo, Norge)"
+        className="p-3 rounded bg-white/80 text-black"
       />
 
-      <input
-        type="number"
-        value={days}
-        onChange={(e) => setDays(Number(e.target.value))}
-        className="p-3 rounded w-full text-lg bg-white/80 text-black placeholder-gray-500 shadow-md"
-      />
+      <datalist id="destinations">
+        {locations.map((loc) => (
+          <option key={loc.label} value={loc.label} />
+        ))}
+      </datalist>
 
-      <button
-        onClick={handleSubmit}
-        className="bg-blue-600 hover:bg-blue-700 text-white font-bold py-3 px-6 rounded mt-2 w-full"
-      >
-        Lag reiseplan
-      </button>
+      {!isKnownLocation && destination && (
+        <p className="text-sm text-black/80">
+          Fant ikke stedet i listen. Du kan fortsatt prøve, eller velg et forslag.
+        </p>
+      )}
     </div>
   );
 }

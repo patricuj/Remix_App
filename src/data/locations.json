@@ -1,0 +1,27 @@
+[
+  { "label": "Oslo, Norge", "city": "Oslo", "country": "Norge" },
+  { "label": "Bergen, Norge", "city": "Bergen", "country": "Norge" },
+  { "label": "Trondheim, Norge", "city": "Trondheim", "country": "Norge" },
+  { "label": "Stavanger, Norge", "city": "Stavanger", "country": "Norge" },
+  { "label": "Tromsø, Norge", "city": "Tromsø", "country": "Norge" },
+
+  { "label": "Stockholm, Sverige", "city": "Stockholm", "country": "Sverige" },
+  { "label": "Göteborg, Sverige", "city": "Göteborg", "country": "Sverige" },
+  { "label": "København, Danmark", "city": "København", "country": "Danmark" },
+  { "label": "Helsinki, Finland", "city": "Helsinki", "country": "Finland" },
+
+  { "label": "Berlin, Tyskland", "city": "Berlin", "country": "Tyskland" },
+  { "label": "München, Tyskland", "city": "München", "country": "Tyskland" },
+
+  { "label": "Paris, Frankrike", "city": "Paris", "country": "Frankrike" },
+  { "label": "Nice, Frankrike", "city": "Nice", "country": "Frankrike" },
+
+  { "label": "Roma, Italia", "city": "Roma", "country": "Italia" },
+  { "label": "Milano, Italia", "city": "Milano", "country": "Italia" },
+
+  { "label": "Barcelona, Spania", "city": "Barcelona", "country": "Spania" },
+  { "label": "Madrid, Spania", "city": "Madrid", "country": "Spania" },
+
+  { "label": "London, Storbritannia", "city": "London", "country": "Storbritannia" },
+  { "label": "Edinburgh, Storbritannia", "city": "Edinburgh", "country": "Storbritannia" }
+]
