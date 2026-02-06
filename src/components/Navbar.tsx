@@ -1,7 +1,9 @@
+import { Link } from "react-router-dom";
+
 export default function Navbar() {
   return (
     <nav>
-      <h1>Min App</h1>
+      <Link to="/">Hjem</Link>
     </nav>
   );
 }
