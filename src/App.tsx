@@ -7,20 +7,25 @@ export default function App() {
       className="min-h-screen bg-cover bg-center relative"
       style={{ backgroundImage: "url('/background_city.jpg')" }}
     >
-      {/* Mørk overlay */}
-      <div className="absolute inset-0 bg-black/50"></div>
+      {/* overlay */}
+      <div className="absolute inset-0 bg-black/50" />
 
-      {/* Innhold */}
-      <div className="relative z-10 flex flex-col items-center justify-center min-h-screen p-8 text-white">
-        <Navbar /> {/* hvis du har navbar */}
-        <h1 className="text-6xl font-bold mb-12 text-center">
-          AI Reiseplanlegger
-        </h1>
+      {/* content */}
+      <div className="relative z-10 min-h-screen flex flex-col text-white">
+        {/* TOPP: Navbar + overskrift */}
+        <header className="px-6 py-4">
+          <Navbar />
+          <h1 className="mt-6 text-5xl font-bold text-center">
+            AI Travel Planer
+          </h1>
+        </header>
 
-        {/* TripForm */}
-        <div className="bg-white/80 p-8 rounded-lg shadow-2xl w-full max-w-md">
-          <Outlet /> {/* her kommer TripForm */}
-        </div>
+        {/* MIDT: Her sentreres det som ligger i routes */}
+        <main className="flex-1 flex items-center justify-center px-6 pb-10">
+          <div className="w-full max-w-lg bg-white/10 backdrop-blur-md border border-white/20 rounded-2xl p-6 shadow-2xl">
+            <Outlet />
+          </div>
+        </main>
       </div>
     </div>
   );
